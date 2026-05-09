@@ -1,5 +1,6 @@
 # Draindrop
 
+[![Install Userscript](https://img.shields.io/badge/Install-Userscript-brightgreen)](https://raw.githubusercontent.com/oooooooo/draindrop/main/draindrop.user.js)
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](./LICENSE)
 
 Open 16 Raindrop bookmarks in new tabs and delete them — one click.
